@@ -1,0 +1,52 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Test and coverage files
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*_token.txt
+
+# Private project data
+data/keys/
+data/database/
+data/documents/uploads/
+agents.db
+
+# Logs
+logs/
+*.log
+
+# Model files
+*.pt
+*.pth
+*.safetensors
+
+# Backup files
+*.backup
+*.backup_*
+
+# Backup Python files
+*_backup.py
+*.py.backup
+
+# Local agent tooling
+.agents/
+
+# Local vector database
+data/knowledge_base/chroma/
+
+# Additional credential and database protection
+*.db
+*.sqlite
+*.sqlite3
+*_private.*
+*_token.txt

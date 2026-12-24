@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langgraph
+transformers
+torch
+pyjwt
+cryptography
+pymupdf
+python-multipart
+pydantic
+python-dotenv
+requests
+google-genai
+chromadb
